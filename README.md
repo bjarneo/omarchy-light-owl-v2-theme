@@ -2,9 +2,7 @@
 
 This light theme pairs the Light Owl palette with four Pristine wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Snowy Owl, Islet, The Library, Delta](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Snowy Owl, Islet, The Library, Delta](screenshots/gallery.webp)
 
 ## Install
 
